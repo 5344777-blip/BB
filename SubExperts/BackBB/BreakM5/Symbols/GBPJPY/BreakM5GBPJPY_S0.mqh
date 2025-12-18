@@ -1,0 +1,5 @@
+#include "BreakM5GBPJPY_Filters.mqh"
+#include "BreakM5GBPJPY_TP1.mqh"
+#include "BreakM5GBPJPY_FiltersType2.mqh"
+#include "BreakM5GBPJPY_FiltersS1Type2.mqh"
+#include "BreakM5GBPJPY_Config.mqh"

@@ -1,0 +1,5 @@
+#include "BBM1SILVER_Filters.mqh"
+#include "BBM1SILVER_TP1.mqh"
+#include "BBM1SILVER_FiltersType2.mqh"
+#include "BBM1SILVER_FiltersS1Type2.mqh"
+#include "BBM1SILVER_Config.mqh"

@@ -1,0 +1,5 @@
+#include "BreakM5WTI_Filters.mqh"
+#include "BreakM5WTI_TP1.mqh"
+#include "BreakM5WTI_FiltersType2.mqh"
+#include "BreakM5WTI_FiltersS1Type2.mqh"
+#include "BreakM5WTI_Config.mqh"

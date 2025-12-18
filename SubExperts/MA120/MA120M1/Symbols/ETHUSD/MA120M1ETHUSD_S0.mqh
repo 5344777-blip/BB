@@ -1,0 +1,5 @@
+#include "MA120M1ETHUSD_Filters.mqh"
+#include "MA120M1ETHUSD_TP1.mqh"
+#include "MA120M1ETHUSD_FiltersType2.mqh"
+#include "MA120M1ETHUSD_FiltersS1Type2.mqh"
+#include "MA120M1ETHUSD_Config.mqh"

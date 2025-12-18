@@ -1,0 +1,51 @@
+#include <Arrays\ArrayObj.mqh>
+
+#include "AquaBear_M5_120_LowVol.mqh"
+
+class CArrayAquaBear_M5_120_LowVol : public CArrayAquaBear
+{
+   public: CArrayAquaBear_M5_120_LowVol(const GraphicsSettingsStruct &graphicsSettingsStruct,CRed* headRedWave = NULL);
+
+   private: void CalculationPenetrationBBMiddle(int shift = 0);
+   protected: virtual CAquaBear_M5_120_LowVol* NewWave() {return new CAquaBear_M5_120_LowVol(_graphicsSettingsStruct,GetPointer(this));}
+};
+
+
+CArrayAquaBear_M5_120_LowVol::CArrayAquaBear_M5_120_LowVol(const GraphicsSettingsStruct &graphicsSettingsStruct,CRed* headRedWave = NULL):
+CArrayAquaBear(graphicsSettingsStruct,headRedWave)
+{
+}
+
+
+void CArrayAquaBear_M5_120_LowVol::CalculationPenetrationBBMiddle(int shift = 0)
+{
+   CRedBear* headRedWave = (CRedBear*)_headRedWave;
+
+   if(headRedWave.TotalGreenDays() == 0)
+      return;
+
+   CGreenDayBearAdvanced *firstGreenDayBear = headRedWave.GetGreenDay(0);
+   int shiftDay = 1 + iBarShift(_Symbol, PERIOD_D1, iTime(_Symbol, _timeFrame, 1 + shift));
+
+   if(firstGreenDayBear.GetLow(shift) >= iLow(Symbol(),_timeFrame,1 + shift))
+   {
+      _isPenetrationBBMiddle = false;
+   }
+
+   if(iClose(Symbol(),_timeFrame,1 + shift) - headRedWave.m_BB.Upper(1 + shift) > PointATR(50, shiftDay))
+   {
+      _isPenetrationBBMiddle = true;
+   }
+
+   if(iHigh(Symbol(),_timeFrame,1 + shift) - headRedWave.m_BB.Upper(1 + shift) > PointATR(70, shiftDay))
+   {
+      _isPenetrationBBMiddle = true;
+   }
+
+   if(Total() > 0)
+   {
+      CArea *area = At(Total() - 1);
+      if(headRedWave.m_BB.CountBarsOverUpper(area.Length(shift),shift) > 4 && !area.IsFinish() && area.IsStart())
+         _isPenetrationBBMiddle = true;
+   }
+}

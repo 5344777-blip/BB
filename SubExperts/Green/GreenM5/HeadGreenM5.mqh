@@ -1,0 +1,7 @@
+#include "SignalGreenM5.mqh"
+#include "TrailingGreenM5.mqh"
+#include "PriceGreenM5.mqh"
+#include "MoneyLotGreenM5.mqh"
+#include "SubExpertGreenM5.mqh"
+#include "PosCloseGreenM5.mqh"
+#include "DictGreenM5.mqh"

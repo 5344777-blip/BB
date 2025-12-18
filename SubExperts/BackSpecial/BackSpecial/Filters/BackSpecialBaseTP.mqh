@@ -1,0 +1,673 @@
+class CBackSpecialBaseTP:public COptObj_BaseFilter
+{
+   protected: void CreateAndAdd_P1(CPositionInfo* position);
+   protected: void CreateAndAdd_P2(CPositionInfo* position){};
+
+   protected: void CreateAndAdd_P1(){};
+   protected: void CreateAndAdd_P2(){};
+   protected: virtual void SetLevelLong();
+   protected: virtual void SetLevelShort();
+
+   protected : virtual bool Trade();
+};
+
+
+
+
+bool CBackSpecialBaseTP::Trade()
+{
+   for(int i = 0; i < TotalFilter(); i++)
+   {
+      double weightFilter =+ At(i).GetLevelNumberForSAGON();
+   }
+   return true;
+}
+
+
+void CBackSpecialBaseTP::SetLevelLong()
+{
+   int countLevel = 10;
+
+   for(int i = 0; i < 10; i++)
+   {
+      _levelLong.Add(ExtExpert.GetBB_120_M15().Upper(1) + PointATR((int)((0.25 + 0.75 * ((double)i / (countLevel - 1))) * _optTP)));
+   }
+}
+
+
+void CBackSpecialBaseTP::SetLevelShort()
+{
+   int countLevel = 10;
+
+   for(int i = 0; i < 10; i++)
+   {
+      _levelShort.Add(ExtExpert.GetBB_120_M15().Lower(1) - PointATR((int)((0.25 + 0.75 * ((double)i / (countLevel - 1))) * _optTP)));
+   }
+}
+
+
+void CBackSpecialBaseTP::CreateAndAdd_P1(CPositionInfo* position)
+{
+   CCustomMA *MA_240 = ExtExpert.GetMA_240_M15();
+   CCustomBB *bb_120 = ExtExpert.GetBB_120_M15();
+   CCustomBB* BB_120H1 = ExtExpert.GetBB_480_M15();
+   CCustomBB* BB_120H4 = ExtExpert.GetBB_120_H4();
+   CCustomBB* BB_100D1 = ExtExpert.GetBB_100_D1();
+
+   CArrayRed *arrayWaveBull = ExtExpert.arrayWaveBull;
+   CRedBull *waveBull = arrayWaveBull.At(arrayWaveBull.Total() - 1);
+   CArrayMABull *arrayBlueBull = waveBull.GetArrayBlue();
+   CMABull *blueBull = arrayBlueBull.At(arrayBlueBull.Total() - 1);
+
+   CArrayRed *arrayWaveBear = ExtExpert.arrayWaveBear;
+   CRedBear *waveBear = arrayWaveBear.At(arrayWaveBear.Total() - 1);
+   CArrayMABear *arrayBlueBear = waveBear.GetArrayBlue();
+   CMABear *blueBear = arrayBlueBear.At(arrayBlueBear.Total() - 1);
+
+   CArrayAquaBull *arrayAquaBull = waveBull.GetArrayAqua();
+   CArrayAquaBear *arrayAquaBear = waveBear.GetArrayAqua();
+
+   CArrayRed *arrayWaveH1Bull = ExtExpert.arrayWaveBullH1;
+   CRedBull *waveH1Bull = arrayWaveH1Bull.At(arrayWaveH1Bull.Total() - 1);
+   CArrayRed *arrayWaveH1Bear = ExtExpert.arrayWaveBearH1;
+   CRedBear *waveH1Bear = arrayWaveH1Bear.At(arrayWaveH1Bear.Total() - 1);
+
+   CArrayMABull *arrayGoldBull = waveBull.GetArrayGold();
+   CMABull* goldBull = arrayGoldBull.At(arrayGoldBull.Total() - 1);
+   CArrayMABear *arrayGoldBear = waveBear.GetArrayGold();
+   CMABear* goldBear = arrayGoldBear.At(arrayGoldBear.Total() - 1);
+
+   bool waveBullIntoH1 = (waveH1Bull != NULL) ? waveH1Bull.Into() : false;
+   bool waveBearIntoH1 = (waveH1Bear != NULL) ? waveH1Bear.Into() : false;
+
+   int waveBullLengthH1 = (waveH1Bull != NULL) ? waveH1Bull.Length() : 0;
+   int waveBearLengthH1 = (waveH1Bear != NULL) ? waveH1Bear.Length() : 0;
+
+   int waveBullLength = (waveBull != NULL) ? waveBull.Length() : 0;
+   int waveBearLength = (waveBear != NULL) ? waveBear.Length() : 0;
+
+   int indexPosition = iBarShift(_Symbol,PERIOD_M15,position.Time());
+   int numberBigWaveOpenBull = waveBull.GetArrayMagenta().NumberWave(indexPosition);
+   int numberBigWaveOpenBear = waveBear.GetArrayMagenta().NumberWave(indexPosition);
+
+   int trueNumberBigWaveBull = waveBull.GetArrayMagenta().At(waveBull.GetArrayMagenta().Total() - 1).TrueNumber();
+   int countStopedGreenDayBull = waveBull.CountStopedGreenDay(indexPosition);
+
+   int trueNumberBigWaveBear = waveBear.GetArrayMagenta().At(waveBear.GetArrayMagenta().Total() - 1).TrueNumber();
+   int countStopedGreenDayBear = waveBear.CountStopedGreenDay(indexPosition);
+
+   CGreenDayBullAdvanced *lastGreenDayBull = waveBull.TotalStopedGreenDays() > 0 ? waveBull.GetGreenDay(waveBull.TotalStopedGreenDays() - 1) : NULL;
+   CGreenDayBearAdvanced *lastGreenDayBear = waveBear.TotalStopedGreenDays() > 0 ? waveBear.GetGreenDay(waveBear.TotalStopedGreenDays() - 1) : NULL;
+
+   MqlDateTime datetimeNow;
+   TimeToStruct(TimeCurrent(),datetimeNow);
+
+   double totalGoldSpecialBear = 0;
+   double totalGoldSpecialBull = 0;
+
+   for(int i=0; i <= arrayGoldBear.Total() - 1;i++)
+   {
+      if(arrayGoldBear.At(i).IsSpecial())
+         totalGoldSpecialBear = totalGoldSpecialBear + 1;
+   }
+   for(int i=0; i <= arrayGoldBull.Total() - 1;i++)
+   {
+      if(arrayGoldBull.At(i).IsSpecial())
+         totalGoldSpecialBull = totalGoldSpecialBull + 1;
+   }
+
+   double totalAquaSpecialBear = 0;
+   double totalAquaSpecialBull = 0;
+
+   for(int i=0; i <= arrayAquaBear.Total() - 1;i++)
+   {
+      if(arrayAquaBear.At(i).IsSpecial())
+         totalAquaSpecialBear = totalAquaSpecialBear + 1;
+   }
+   for(int i=0; i <= arrayAquaBull.Total() - 1;i++)
+   {
+      if(arrayAquaBull.At(i).IsSpecial())
+         totalAquaSpecialBull = totalAquaSpecialBull + 1;
+   }
+
+   bool touchMALong = false;
+   bool touchMAShort = false;
+   for(int i = 1; i < indexPosition; i++)
+   {
+      if(Bar(i).High() > bb_120.Middle(i) - PointATR(30))
+         touchMALong = true;
+      if(Bar(i).Low() < bb_120.Middle(i) + PointATR(30))
+         touchMAShort = true;
+   }
+
+
+   //0
+   Create(0,true);
+   GetLastTest1()._leftLong = waveBullLengthH1;
+   GetLastTest1()._leftShort = waveBearLengthH1;
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 50;
+   GetLastTest1()._finish = 1000;
+   GetLastFilter().AddLogicCondLong(arrayWaveH1Bull.Total() > 0 && waveBullIntoH1);
+   GetLastFilter().AddLogicCondShort(arrayWaveH1Bear.Total() > 0 && waveBearIntoH1);
+
+   //1
+   Create();
+   GetLastTest1()._leftLong = BB_120H1.Upper(indexPosition) - BB_120H1.Lower(indexPosition);
+   GetLastTest1()._leftShort = BB_120H1.Upper(indexPosition) - BB_120H1.Lower(indexPosition);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 800;
+   GetLastTest1()._finish = 3500;
+   RevertSign();
+
+   //6
+   Create(2);
+   GetLastTest1()._leftLong = BB_120H1.Lower(indexPosition) - iLow(_Symbol,PERIOD_M15,waveBear.IndexLow());
+   GetLastTest1()._leftShort = iHigh(_Symbol,PERIOD_M15,waveBull.IndexHigh()) - BB_120H1.Upper(indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 1000;
+   RevertSign();  
+
+   //8
+   Create(1);
+   GetLastTest1()._leftLong = BB_120H1.CountBarsUnderLower(100,indexPosition);
+   GetLastTest1()._leftShort = BB_120H1.CountBarsOverUpper(100,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 100;
+
+   //8
+   Create(1);
+   GetLastTest1()._leftLong = BB_120H1.CountBarsUnderLower(300,indexPosition);
+   GetLastTest1()._leftShort = BB_120H1.CountBarsOverUpper(300,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 200;
+
+   //12
+   Create(0,true);
+   GetLastTest1()._leftLong = BB_120H1.Lower(10 + indexPosition) - BB_120H1.Lower(indexPosition);
+   GetLastTest1()._leftShort = BB_120H1.Upper(indexPosition) - BB_120H1.Upper(10 + indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 400;
+
+   //13
+   Create(0,true);
+   GetLastTest1()._leftLong = BB_120H1.Middle(10 + indexPosition) - BB_120H1.Middle(indexPosition);
+   GetLastTest1()._leftShort = BB_120H1.Middle(indexPosition) - BB_120H1.Middle(10 + indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 200;
+
+   //14
+   Create(-1,true);
+   GetLastTest1()._leftLong = BB_120H1.Middle(indexPosition) - iLow(_Symbol,PERIOD_M15,waveBear.IndexLow());
+   GetLastTest1()._leftShort = iHigh(_Symbol,PERIOD_M15,waveBull.IndexHigh()) - BB_120H1.Middle(indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 2000;
+
+////////////BBH1+
+////////////bb_120
+
+
+   //21
+   Create();
+   GetLastTest1()._leftLong = bb_120.Upper(indexPosition) - bb_120.Lower(indexPosition);
+   GetLastTest1()._leftShort = bb_120.Upper(indexPosition) - bb_120.Lower(indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 300;
+   GetLastTest1()._finish = 2000;
+   RevertSign();  
+
+   //22
+   Create(-1,true);
+   GetLastTest1()._leftLong = MA_240.MA(indexPosition) - iLow(_Symbol,PERIOD_M15,waveBear.IndexLow());
+   GetLastTest1()._leftShort = iHigh(_Symbol,PERIOD_M15,waveBull.IndexHigh()) - MA_240.MA(indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 2000;
+   RevertSign();  
+
+   //24
+   Create();
+   GetLastTest1()._leftLong = bb_120.Lower(5 + indexPosition) - bb_120.Lower(indexPosition);
+   GetLastTest1()._leftShort = bb_120.Upper(indexPosition) - bb_120.Upper(5 + indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 300;
+
+   //25
+   Create();
+   GetLastTest1()._leftLong = bb_120.IndexTouchUpperBottom();
+   GetLastTest1()._leftShort = bb_120.IndexTouchLowerTop();
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 10;
+   GetLastTest1()._finish = 200;
+
+////////////MA_240
+//////////SAW + ATR + KK
+
+   //26
+   Create(3);
+   GetLastTest1()._leftLong = Saw(100,indexPosition);
+   GetLastTest1()._leftShort = Saw(100,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 5;
+   GetLastTest1()._finish = 8;
+
+   //27
+   Create(3);
+   GetLastTest1()._leftLong = Saw(200,indexPosition);
+   GetLastTest1()._leftShort = Saw(200,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 7;
+   GetLastTest1()._finish = 12;
+
+   //28
+   Create(4);
+   GetLastTest1()._leftLong = Saw(500,indexPosition);
+   GetLastTest1()._leftShort = Saw(500,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 10;
+   GetLastTest1()._finish = 20;
+
+   //29
+   Create(4);
+   GetLastTest1()._leftLong = Saw(1000,indexPosition);
+   GetLastTest1()._leftShort = Saw(1000,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 15;
+   GetLastTest1()._finish = 30;
+
+   //26
+   Create(3);
+   GetLastTest1()._leftLong = Saw(100,indexPosition);
+   GetLastTest1()._leftShort = Saw(100,indexPosition);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 6;
+
+   //27
+   Create(3);
+   GetLastTest1()._leftLong = Saw(200,indexPosition);
+   GetLastTest1()._leftShort = Saw(200,indexPosition);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 3;
+   GetLastTest1()._finish = 8;
+
+   //28
+   Create(4);
+   GetLastTest1()._leftLong = Saw(500,indexPosition);
+   GetLastTest1()._leftShort = Saw(500,indexPosition);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 4;
+   GetLastTest1()._finish = 10;
+
+   //29
+   Create(4);
+   GetLastTest1()._leftLong = Saw(1000,indexPosition);
+   GetLastTest1()._leftShort = Saw(1000,indexPosition);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 5;
+   GetLastTest1()._finish = 10;
+
+   //31
+   Create(5,true);
+   GetLastTest1()._leftLong = KK(50,indexPosition,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(50,indexPosition,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1.5;
+   GetLastTest1()._finish = 2;
+
+   //31
+   Create(5,true);
+   GetLastTest1()._leftLong = KK(50,indexPosition,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(50,indexPosition,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 2.8;
+
+   //31
+   Create(5,true);
+   GetLastTest1()._leftLong = KK(100,indexPosition,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(100,indexPosition,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1.5;
+   GetLastTest1()._finish = 2;
+
+   //31
+   Create(5,true);
+   GetLastTest1()._leftLong = KK(100,indexPosition,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(100,indexPosition,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 2.8;
+
+   //31
+   Create(5,true);
+   GetLastTest1()._leftLong = KK(200,indexPosition,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(200,indexPosition,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1.5;
+   GetLastTest1()._finish = 2;
+
+   //31
+   Create(5,true);
+   GetLastTest1()._leftLong = KK(200,indexPosition,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(200,indexPosition,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 2.8;
+
+   //20
+   Create(6,true);
+   GetLastTest1()._leftLong = ATR(1) / (Bar(1).Close() + DBL_EPSILON) / _Point;
+   GetLastTest1()._leftShort = ATR(1) / (Bar(1).Close() + DBL_EPSILON) / _Point;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 800;
+   GetLastTest1()._finish = 2500;
+
+   //20
+   Create(6,true);
+   GetLastTest1()._leftLong = ATR(1) / (Bar(1).Close() + DBL_EPSILON) / _Point;
+   GetLastTest1()._leftShort = ATR(1) / (Bar(1).Close() + DBL_EPSILON) / _Point;
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 400;
+   GetLastTest1()._finish = 1000;
+
+   //28
+   Create(-1,true);
+   GetLastTest1()._leftLong = Saw(waveBear.IndexLow(),1);
+   GetLastTest1()._leftShort = Saw(waveBull.IndexHigh(),1);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 10;
+   GetLastFilter().AddLogicCondLong(indexPosition > 50);
+   GetLastFilter().AddLogicCondShort(indexPosition > 50);
+
+   //59
+   Create(-1,true);
+   GetLastTest1()._leftLong = KK(indexPosition,1,PERIOD_M15);
+   GetLastTest1()._leftShort = KK(indexPosition,1,PERIOD_M15);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 3;
+   GetLastFilter().AddLogicCondLong(indexPosition > 50);
+   GetLastFilter().AddLogicCondShort(indexPosition > 50);
+
+////////   /// SAW + ATR + KK
+////////   /// RSI Bull Long
+
+   //39
+   Create(7);
+   GetLastTest1()._leftLong = RSITouchBBHigh(2);
+   GetLastTest1()._leftShort = RSITouchBBLow(2);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1.5;
+   GetLastTest1()._finish = 6;
+
+   //39
+   Create(7);
+   GetLastTest1()._leftLong = RSITouchMA120High(2);
+   GetLastTest1()._leftShort = RSITouchMA120Low(2);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1.5;
+   GetLastTest1()._finish = 6;
+
+   //39
+   Create(7);
+   GetLastTest1()._leftLong = RSIHigh(40,waveBear.IndexLow());
+   GetLastTest1()._leftShort = RSILow(40,waveBull.IndexHigh());
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 10;
+
+   //39
+   Create(7);
+   GetLastTest1()._leftLong = RSIHigh(20,waveBear.IndexLow());
+   GetLastTest1()._leftShort = RSILow(20,waveBull.IndexHigh());
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 2;
+   GetLastTest1()._finish = 10;
+
+////////   /// RSI Bull Long
+////////   /// RSI Bear Long
+
+   //43
+   Create(7);
+   GetLastTest1()._leftLong = HowManyBearCand(30,indexPosition);
+   GetLastTest1()._leftShort = HowManyBullCand(30,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 10;
+   GetLastTest1()._finish = 30;
+
+   //44
+   Create(7);
+   GetLastTest1()._leftLong = HowManyBearCand(50,indexPosition);
+   GetLastTest1()._leftShort = HowManyBullCand(50,indexPosition);
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 10;
+   GetLastTest1()._finish = 40;
+
+////////// Length
+
+   //47
+   Create(9,true);
+   GetLastTest1()._leftLong = waveBear.TotalGreenDays();
+   GetLastTest1()._leftShort = waveBull.TotalGreenDays();
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 10;
+
+   //48
+   Create(9,true);
+   GetLastTest1()._leftLong = totalAquaSpecialBear + totalGoldSpecialBear;
+   GetLastTest1()._leftShort = totalAquaSpecialBull + totalGoldSpecialBull;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 0;
+   GetLastTest1()._finish = 9;
+   RevertSign();
+
+   //52
+   Create(9,true);
+   GetLastTest1()._leftLong = waveBearLength;
+   GetLastTest1()._leftShort = waveBullLength;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 50;
+   GetLastTest1()._finish = 1000;
+
+   //54
+   Create(9,true);
+   GetLastTest1()._leftLong = waveBear.Height();
+   GetLastTest1()._leftShort = waveBull.Height();
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 400;
+   GetLastTest1()._finish = 2000;
+
+   //83
+   Create(15,true);
+   GetLastTest1()._leftLong = waveBear.IndexLow();
+   GetLastTest1()._leftShort = waveBull.IndexHigh();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 20;
+   GetLastTest1()._finish = 100;
+   GetLastFilter().AddLogicCondLong(!touchMALong);
+   GetLastFilter().AddLogicCondShort(!touchMAShort);
+
+   //84
+   Create(15,true);
+   GetLastTest1()._leftLong = waveBear.IndexLow();
+   GetLastTest1()._leftShort = waveBull.IndexHigh();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 20;
+   GetLastTest1()._finish = 100;
+   GetLastFilter().AddLogicCondLong(bb_120.CountBarsOverMiddle(indexPosition,1) <= 1);
+   GetLastFilter().AddLogicCondShort(bb_120.CountBarsUnderMiddle(indexPosition,1) <= 1);
+
+   //84
+   Create(15,true);
+   GetLastTest1()._leftLong = waveBear.IndexLow();
+   GetLastTest1()._leftShort = waveBull.IndexHigh();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 20;
+   GetLastTest1()._finish = 100;
+   GetLastFilter().AddLogicCondLong(bb_120.CountBarsOverMiddle(indexPosition,1) <= 1 && trueNumberBigWaveBear == 1);
+   GetLastFilter().AddLogicCondShort(bb_120.CountBarsUnderMiddle(indexPosition,1) <= 1 && trueNumberBigWaveBull == 1);
+
+   //85
+   Create(15,true);
+   GetLastTest1()._leftLong = waveBear.IndexLow();
+   GetLastTest1()._leftShort = waveBull.IndexHigh();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 50;
+   GetLastTest1()._finish = 100;
+   GetLastFilter().AddLogicCondLong(MA_240.CountBarsOverMA(indexPosition,1) <= 1);
+   GetLastFilter().AddLogicCondShort(MA_240.CountBarsUnderMA(indexPosition,1) <= 1);
+
+   //19
+   Create(15,true);
+   GetLastTest1()._leftLong = waveBear.IndexLow();
+   GetLastTest1()._leftShort = waveBull.IndexHigh();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 50;
+   GetLastTest1()._finish = 150;
+   GetLastFilter().AddLogicCondLong(BB_120H1.CountBarsOverMiddle(indexPosition,1) == 0);
+   GetLastFilter().AddLogicCondShort(BB_120H1.CountBarsUnderMiddle(indexPosition,1) == 0);
+
+   //19
+   Create(15,true);
+   GetLastTest1()._leftLong = waveBear.IndexLow();
+   GetLastTest1()._leftShort = waveBull.IndexHigh();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 50;
+   GetLastTest1()._finish = 150;
+   GetLastFilter().AddLogicCondLong(BB_120H1.CountBarsOverUpper(indexPosition,1) == 0);
+   GetLastFilter().AddLogicCondShort(BB_120H1.CountBarsUnderLower(indexPosition,1) == 0);
+
+   //55
+   Create(9,true);
+   GetLastTest1()._leftLong = bb_120.Lower(waveBearLength) - iLow(_Symbol,PERIOD_M15,waveBear.IndexLow());
+   GetLastTest1()._leftShort = iHigh(_Symbol,PERIOD_M15,waveBull.IndexHigh()) - bb_120.Upper(waveBullLength);
+   GetLastTest1()._sign = SIGN_LESS;
+   GetLastTest1()._right = FUN_POINT_ATR;
+   GetLastTest1()._start = 400;
+   GetLastTest1()._finish = 2000;
+
+   //62
+   Create(9,true);
+   GetLastTest1()._leftLong = trueNumberBigWaveBear;
+   GetLastTest1()._leftShort = trueNumberBigWaveBull;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 10;
+   RevertSign();
+
+   //64
+   Create(13,true);
+   GetLastTest1()._leftLong = waveBear.NewZIndex();
+   GetLastTest1()._leftShort = waveBull.NewZIndex();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 10;
+
+   //65
+   Create(13,true);
+   GetLastTest1()._leftLong = waveBear.ZIndex();
+   GetLastTest1()._leftShort = waveBull.ZIndex();
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 10;
+
+   //66
+   Create(13,true);
+   GetLastTest1()._leftLong = waveBearLength;
+   GetLastTest1()._leftShort = waveBullLength;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 1000;
+   GetLastFilter().AddLogicCondLong(waveBear.NewZIndex() >= 3);
+   GetLastFilter().AddLogicCondShort(waveBull.NewZIndex() >= 3);
+
+   //67
+   Create(14,true);
+   GetLastTest1()._leftLong = indexPosition;
+   GetLastTest1()._leftShort = indexPosition;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 150;
+
+   //68
+   Create(14,true);
+   GetLastTest1()._leftLong = indexPosition;
+   GetLastTest1()._leftShort = indexPosition;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 1;
+   GetLastTest1()._finish = 100;
+   GetLastFilter().AddLogicCondLong(waveBear.NewZIndex() >= 3);
+   GetLastFilter().AddLogicCondShort(waveBull.NewZIndex() >= 3);
+
+   //59
+   Create(-1,true);
+   GetLastTest1()._leftLong = datetimeNow.day_of_year;
+   GetLastTest1()._leftShort = datetimeNow.day_of_year;
+   GetLastTest1()._sign = SIGN_MORE;
+   GetLastTest1()._right = FUN_VARIABLE;
+   GetLastTest1()._start = 347;
+   GetLastTest1()._finish = 366;
+
+}

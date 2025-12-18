@@ -1,0 +1,5 @@
+#include "BreakM30GOLD_Filters.mqh"
+#include "BreakM30GOLD_TP1.mqh"
+#include "BreakM30GOLD_FiltersType2.mqh"
+#include "BreakM30GOLD_FiltersS1Type2.mqh"
+#include "BreakM30GOLD_Config.mqh"

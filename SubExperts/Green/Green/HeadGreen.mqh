@@ -1,0 +1,7 @@
+#include "SignalGreen.mqh"
+#include "TrailingGreen.mqh"
+#include "PriceGreen.mqh"
+#include "MoneyLotGreen.mqh"
+#include "SubExpertGreen.mqh"
+#include "PosCloseGreen.mqh"
+#include "DictGreen.mqh"

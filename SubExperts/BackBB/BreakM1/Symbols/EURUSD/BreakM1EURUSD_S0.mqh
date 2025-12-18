@@ -1,0 +1,5 @@
+#include "BreakM1EURUSD_Filters.mqh"
+#include "BreakM1EURUSD_TP1.mqh"
+#include "BreakM1EURUSD_FiltersType2.mqh"
+#include "BreakM1EURUSD_FiltersS1Type2.mqh"
+#include "BreakM1EURUSD_Config.mqh"

@@ -1,0 +1,5 @@
+#include "ReversalM1BTCUSD_Filters.mqh"
+#include "ReversalM1BTCUSD_TP1.mqh"
+#include "ReversalM1BTCUSD_FiltersType2.mqh"
+#include "ReversalM1BTCUSD_FiltersS1Type2.mqh"
+#include "ReversalM1BTCUSD_Config.mqh"

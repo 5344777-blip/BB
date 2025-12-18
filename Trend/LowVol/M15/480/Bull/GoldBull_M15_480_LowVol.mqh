@@ -1,0 +1,58 @@
+#include "..\..\..\..\..\Core\Wave\MA\MABull.mqh"
+
+
+class CGoldBull_M15_480_LowVol: public CMABull
+{
+   public: CGoldBull_M15_480_LowVol(const GraphicsSettingsStruct &graphicsSettingsStruct,CArrayObj* headArray);
+   public: CGoldBull_M15_480_LowVol();
+   public: ~CGoldBull_M15_480_LowVol();
+
+   public: CGoldBull_M15_480_LowVol(const CMABull &waveBlue);
+   public: CGoldBull_M15_480_LowVol(const CGoldBull_M15_480_LowVol &waveBlue);
+
+   protected: bool IsConditionStart(int shift = 0);
+   private: virtual bool IsTouch(int shift = 0);
+};
+
+
+CGoldBull_M15_480_LowVol::CGoldBull_M15_480_LowVol(const GraphicsSettingsStruct &graphicsSettingsStruct,CArrayObj* headArray):
+CMABull(graphicsSettingsStruct,headArray)
+{
+}
+
+
+CGoldBull_M15_480_LowVol::~CGoldBull_M15_480_LowVol()
+{
+}
+
+
+bool CGoldBull_M15_480_LowVol::IsConditionStart(int shift = 0)
+{
+   CRedBull* headRedWave = (CRedBull*)(_headArray._headRedWave);
+
+   if(headRedWave.CountStopedGreenDay(iBarShift(Symbol(),_timeFrame, headRedWave.Start())) < 1)
+      return false;
+
+   CGreenDayBullAdvanced *lastGreenDay = headRedWave.GetGreenDay(headRedWave.TotalGreenDays() - 1);
+   CGreenDayBullAdvanced *lastStopedGreenDay = lastGreenDay.GetIsFinish() ? lastGreenDay : headRedWave.GetGreenDay(headRedWave.TotalGreenDays() - 2);
+   CArrayMABull* headArray = (CArrayMABull*)(_headArray);
+
+   if(headArray.Total() > 0)
+      if(headArray.At(headArray.Total() - 1).Finish() > lastStopedGreenDay.GetDtFinish())
+         return false;
+
+   return IsTouch(shift) && headArray._MA.CountBarsOverMA(24*4,shift) > headArray._MA.CountBarsUnderMA(24*4,shift);
+}
+
+
+bool CGoldBull_M15_480_LowVol::IsTouch(int shift = 0)
+{
+   CArrayMABull* headArray = (CArrayMABull*)(_headArray);
+   bool result = false;
+
+   result = result ||((headArray._MA.MA(1) - headArray._MA.MA(10)) > PointATR(40) &&
+   !headArray._isPenetrationBBMiddle && (headArray._MA.IsTouchTop(1 + shift,90)));
+
+
+   return result || (!headArray._isPenetrationBBMiddle && (headArray._MA.IsTouchTop(1 + shift,50)));
+}

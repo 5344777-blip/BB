@@ -1,0 +1,5 @@
+#include "MA240M1SPX500_Filters.mqh"
+#include "MA240M1SPX500_TP1.mqh"
+#include "MA240M1SPX500_FiltersType2.mqh"
+#include "MA240M1SPX500_FiltersS1Type2.mqh"
+#include "MA240M1SPX500_Config.mqh"

@@ -1,0 +1,5 @@
+#include "MA240M1SILVER_Filters.mqh"
+#include "MA240M1SILVER_TP1.mqh"
+#include "MA240M1SILVER_FiltersType2.mqh"
+#include "MA240M1SILVER_FiltersS1Type2.mqh"
+#include "MA240M1SILVER_Config.mqh"

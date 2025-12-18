@@ -1,0 +1,792 @@
+      CArrayObj* currentArrayModels;
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_001_6));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_001_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_001_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_001_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_001_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_001_11));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_002_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_12));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_003_23));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_004_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_005_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_005_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_005_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_005_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_005_11));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_005_12));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_006_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_007_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_007_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_007_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_007_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_007_11));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_007_12));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_008_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_009_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_12));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_010_23));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_12));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_011_23));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_012_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_23));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_013_24));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_12));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_13));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_14));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_15));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_16));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_17));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_18));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_19));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_20));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_21));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_22));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_014_23));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_015_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_015_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_015_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_015_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_015_11));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_015_12));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_016_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_016_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_016_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_016_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_016_11));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_016_12));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_017_6));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_017_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_017_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_017_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_017_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_017_11));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_018_5));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_018_6));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_018_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_018_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_018_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_018_10));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_019_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_019_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_019_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_019_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_019_11));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_019_12));
+
+      _arrayGBM.Add(new CArrayObj());
+      currentArrayModels = _arrayGBM.At(_arrayGBM.Total() - 1);
+
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_020_7));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_020_8));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_020_9));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_020_10));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_020_11));
+      currentArrayModels.Add(new CGBM(BB_EURUSD_GBM_020_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_001_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_001_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_001_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_001_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_001_5));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_002_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_003_11));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_004_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_005_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_005_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_005_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_005_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_005_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_005_6));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_006_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_007_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_007_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_007_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_007_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_007_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_007_6));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_008_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_009_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_010_11));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_011_11));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_012_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_11));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_013_12));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_6));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_7));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_8));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_9));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_10));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_014_11));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_015_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_015_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_015_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_015_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_015_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_015_6));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_016_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_016_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_016_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_016_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_016_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_016_6));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_017_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_017_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_017_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_017_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_017_5));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_018_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_018_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_018_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_018_4));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_019_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_019_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_019_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_019_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_019_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_019_6));
+
+      _arrayRF.Add(new CArrayObj());
+      currentArrayModels = _arrayRF.At(_arrayRF.Total() - 1);
+
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_020_1));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_020_2));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_020_3));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_020_4));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_020_5));
+      currentArrayModels.Add(new CRF(BB_EURUSD_RF_020_6));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_001_12));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_001_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_001_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_001_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_001_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_001_17));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_002_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_24));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_003_35));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_004_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_005_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_005_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_005_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_005_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_005_17));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_005_18));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_006_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_007_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_007_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_007_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_007_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_007_17));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_007_18));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_008_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_009_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_24));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_010_35));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_24));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_011_35));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_012_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_35));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_013_36));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_24));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_25));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_26));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_27));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_28));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_29));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_30));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_31));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_32));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_33));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_34));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_014_35));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_015_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_015_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_015_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_015_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_015_17));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_015_18));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_016_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_016_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_016_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_016_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_016_17));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_016_18));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_017_12));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_017_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_017_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_017_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_017_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_017_17));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_018_11));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_018_12));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_018_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_018_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_018_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_018_16));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_019_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_019_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_019_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_019_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_019_17));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_019_18));
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_020_13));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_020_14));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_020_15));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_020_16));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_020_17));
+      currentArrayModels.Add(new CXGB(BB_EURUSD_XGB_020_18));
+

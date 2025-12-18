@@ -1,0 +1,22 @@
+enum ENUM_SYMBOL
+{
+   GBPUSD,
+   USDJPY,
+   EURUSD,
+   EURGBP,
+   BTCUSD,
+   AUDUSD,
+   DAX,
+   ETHUSD,
+   EURCHF,
+   GOLD,
+   NIKK225,
+   NQ100,
+   NZDUSD,
+   SILVER,
+   SPX500,
+   TESLA,
+   USDCAD,
+   WTI,
+   GBPJPY
+};

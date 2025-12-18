@@ -1,0 +1,5 @@
+#include "ReversalM5DAX_Filters.mqh"
+#include "ReversalM5DAX_TP1.mqh"
+#include "ReversalM5DAX_FiltersType2.mqh"
+#include "ReversalM5DAX_FiltersS1Type2.mqh"
+#include "ReversalM5DAX_Config.mqh"

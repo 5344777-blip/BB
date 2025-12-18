@@ -1,0 +1,7 @@
+      CArrayObj* currentArrayModels;
+
+      _arrayXGB.Add(new CArrayObj());
+      currentArrayModels = _arrayXGB.At(_arrayXGB.Total() - 1);
+
+      currentArrayModels.Add(new CXGB(BBM30_GBPUSD_XGB_001_3));
+

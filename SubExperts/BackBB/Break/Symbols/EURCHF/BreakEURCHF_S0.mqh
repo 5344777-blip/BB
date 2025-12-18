@@ -1,0 +1,5 @@
+#include "BreakEURCHF_Filters.mqh"
+#include "BreakEURCHF_TP1.mqh"
+#include "BreakEURCHF_FiltersType2.mqh"
+#include "BreakEURCHF_FiltersS1Type2.mqh"
+#include "BreakEURCHF_Config.mqh"

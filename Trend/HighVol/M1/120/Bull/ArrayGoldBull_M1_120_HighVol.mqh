@@ -1,0 +1,49 @@
+#include <Arrays\ArrayObj.mqh>
+#include "GoldBull_M1_120_HighVol.mqh"
+
+
+class CArrayGoldBull_M1_120_HighVol : public CArrayMABull
+{
+   public: CArrayGoldBull_M1_120_HighVol(const GraphicsSettingsStruct &graphicsSettingsStruct, CCustomMA* MA,CRed* headRedWave = NULL);
+   private: void CalculationPenetrationBBMiddle(int shift = 0);
+   protected: virtual CGoldBull_M1_120_HighVol* NewWave() {return new CGoldBull_M1_120_HighVol(_graphicsSettingsStruct,GetPointer(this));};
+};
+
+
+CArrayGoldBull_M1_120_HighVol::CArrayGoldBull_M1_120_HighVol(const GraphicsSettingsStruct &graphicsSettingsStruct, CCustomMA* MA,CRed* headRedWave = NULL):
+CArrayMABull(graphicsSettingsStruct, MA,headRedWave)
+{
+}
+
+
+void CArrayGoldBull_M1_120_HighVol::CalculationPenetrationBBMiddle(int shift = 0)
+{
+   CRedBull* headRedWave = (CRedBull*)_headRedWave;
+
+   if(headRedWave.TotalGreenDays() == 0)
+      return;
+
+   CGreenDayBullAdvanced *firstGreenDayBull = headRedWave.GetGreenDay(0);
+
+   if(iHigh(Symbol(),_timeFrame,1 + shift) >= firstGreenDayBull.GetHigh(shift))
+   {
+      _isPenetrationBBMiddle = false;
+   }
+
+   if(_MA.MA(1 + shift) - iClose(Symbol(),_timeFrame,1 + shift) > PointATR(35))
+   {
+      _isPenetrationBBMiddle = true;
+   }
+   
+   if(_MA.MA(1 + shift) - iLow(Symbol(),_timeFrame,1 + shift) > PointATR(45))
+   {
+      _isPenetrationBBMiddle = true;
+   }
+   
+   if(Total() > 0)
+   {
+      CMABull *area = At(Total() - 1);
+      if(_MA.CountBarsUnderMA(area.Length(shift),shift) >= 18 && !area.IsFinish() && area.IsStart())
+         _isPenetrationBBMiddle = true;
+   }
+}

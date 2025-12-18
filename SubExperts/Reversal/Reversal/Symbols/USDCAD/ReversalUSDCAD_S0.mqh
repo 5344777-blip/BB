@@ -1,0 +1,5 @@
+#include "ReversalUSDCAD_Filters.mqh"
+#include "ReversalUSDCAD_TP1.mqh"
+#include "ReversalUSDCAD_FiltersType2.mqh"
+#include "ReversalUSDCAD_FiltersS1Type2.mqh"
+#include "ReversalUSDCAD_Config.mqh"

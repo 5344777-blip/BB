@@ -1,0 +1,5 @@
+#include "MA120M1USDJPY_Filters.mqh"
+#include "MA120M1USDJPY_TP1.mqh"
+#include "MA120M1USDJPY_FiltersType2.mqh"
+#include "MA120M1USDJPY_FiltersS1Type2.mqh"
+#include "MA120M1USDJPY_Config.mqh"

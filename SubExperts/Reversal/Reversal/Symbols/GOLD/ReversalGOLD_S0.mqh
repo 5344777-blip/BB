@@ -1,0 +1,5 @@
+#include "ReversalGOLD_Filters.mqh"
+#include "ReversalGOLD_TP1.mqh"
+#include "ReversalGOLD_FiltersType2.mqh"
+#include "ReversalGOLD_FiltersS1Type2.mqh"
+#include "ReversalGOLD_Config.mqh"

@@ -1,0 +1,5 @@
+#include "MA240M1AUDUSD_Filters.mqh"
+#include "MA240M1AUDUSD_TP1.mqh"
+#include "MA240M1AUDUSD_FiltersType2.mqh"
+#include "MA240M1AUDUSD_FiltersS1Type2.mqh"
+#include "MA240M1AUDUSD_Config.mqh"

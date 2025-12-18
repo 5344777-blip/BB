@@ -1,0 +1,55 @@
+#include "..\..\..\..\..\Core\Wave\MA\MABull.mqh"
+
+
+class CGoldBull_M1_120_HighVol: public CMABull
+{
+   public: CGoldBull_M1_120_HighVol(const GraphicsSettingsStruct &graphicsSettingsStruct,CArrayObj* headArray);
+   public: CGoldBull_M1_120_HighVol();
+   public: ~CGoldBull_M1_120_HighVol();
+
+   public: CGoldBull_M1_120_HighVol(const CMABull &waveBlue);
+   public: CGoldBull_M1_120_HighVol(const CGoldBull_M1_120_HighVol &waveBlue);
+
+   protected: bool IsConditionStart(int shift = 0);
+   private: virtual bool IsTouch(int shift = 0);
+};
+
+
+CGoldBull_M1_120_HighVol::CGoldBull_M1_120_HighVol(const GraphicsSettingsStruct &graphicsSettingsStruct,CArrayObj* headArray):
+CMABull(graphicsSettingsStruct,headArray)
+{
+}
+
+
+CGoldBull_M1_120_HighVol::~CGoldBull_M1_120_HighVol()
+{
+}
+
+
+bool CGoldBull_M1_120_HighVol::IsConditionStart(int shift = 0)
+{
+   CRedBull* headRedWave = (CRedBull*)(_headArray._headRedWave);
+
+   if(headRedWave.CountStopedGreenDay(iBarShift(Symbol(),_timeFrame, headRedWave.Start())) < 1)
+      return false;
+
+   CGreenDayBullAdvanced *lastGreenDay = headRedWave.GetGreenDay(headRedWave.TotalGreenDays() - 1);
+   CGreenDayBullAdvanced *lastStopedGreenDay = lastGreenDay.GetIsFinish() ? lastGreenDay : headRedWave.GetGreenDay(headRedWave.TotalGreenDays() - 2);
+   CArrayMABull* headArray = (CArrayMABull*)(_headArray);
+
+   if(headArray.Total() > 0)
+      if(headArray.At(headArray.Total() - 1).Finish() > lastStopedGreenDay.GetDtFinish())
+         return false;
+
+   return IsTouch(shift) && headArray._MA.CountBarsOverMA(24*4,shift) > headArray._MA.CountBarsUnderMA(24*4,shift);
+}
+
+
+bool CGoldBull_M1_120_HighVol::IsTouch(int shift = 0)
+{
+   CArrayMABull* headArray = (CArrayMABull*)(_headArray);
+   bool result = false;
+
+
+   return result || (!headArray._isPenetrationBBMiddle && (headArray._MA.IsTouchTop(1 + shift,10)));
+}

@@ -1,0 +1,5 @@
+#include "MA240M1NZDUSD_Filters.mqh"
+#include "MA240M1NZDUSD_TP1.mqh"
+#include "MA240M1NZDUSD_FiltersType2.mqh"
+#include "MA240M1NZDUSD_FiltersS1Type2.mqh"
+#include "MA240M1NZDUSD_Config.mqh"

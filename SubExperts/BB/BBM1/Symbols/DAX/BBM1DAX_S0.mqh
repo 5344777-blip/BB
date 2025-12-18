@@ -1,0 +1,5 @@
+#include "BBM1DAX_Filters.mqh"
+#include "BBM1DAX_TP1.mqh"
+#include "BBM1DAX_FiltersType2.mqh"
+#include "BBM1DAX_FiltersS1Type2.mqh"
+#include "BBM1DAX_Config.mqh"

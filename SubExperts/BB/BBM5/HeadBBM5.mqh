@@ -1,0 +1,7 @@
+#include "SignalBBM5.mqh"
+#include "TrailingBBM5.mqh"
+#include "PriceBBM5.mqh"
+#include "MoneyLotBBM5.mqh"
+#include "SubExpertBBM5.mqh"
+#include "PosCloseBBM5.mqh"
+#include "DictBBM5.mqh"

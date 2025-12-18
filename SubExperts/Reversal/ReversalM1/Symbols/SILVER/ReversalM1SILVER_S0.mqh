@@ -1,0 +1,5 @@
+#include "ReversalM1SILVER_Filters.mqh"
+#include "ReversalM1SILVER_TP1.mqh"
+#include "ReversalM1SILVER_FiltersType2.mqh"
+#include "ReversalM1SILVER_FiltersS1Type2.mqh"
+#include "ReversalM1SILVER_Config.mqh"

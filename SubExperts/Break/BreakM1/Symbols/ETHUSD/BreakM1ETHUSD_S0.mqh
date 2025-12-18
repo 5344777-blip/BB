@@ -1,0 +1,5 @@
+#include "BreakM1ETHUSD_Filters.mqh"
+#include "BreakM1ETHUSD_TP1.mqh"
+#include "BreakM1ETHUSD_FiltersType2.mqh"
+#include "BreakM1ETHUSD_FiltersS1Type2.mqh"
+#include "BreakM1ETHUSD_Config.mqh"

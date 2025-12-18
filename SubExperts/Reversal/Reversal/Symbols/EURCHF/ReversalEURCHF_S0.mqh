@@ -1,0 +1,5 @@
+#include "ReversalEURCHF_Filters.mqh"
+#include "ReversalEURCHF_TP1.mqh"
+#include "ReversalEURCHF_FiltersType2.mqh"
+#include "ReversalEURCHF_FiltersS1Type2.mqh"
+#include "ReversalEURCHF_Config.mqh"

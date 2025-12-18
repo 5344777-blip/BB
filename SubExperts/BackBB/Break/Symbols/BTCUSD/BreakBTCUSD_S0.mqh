@@ -1,0 +1,5 @@
+#include "BreakBTCUSD_Filters.mqh"
+#include "BreakBTCUSD_TP1.mqh"
+#include "BreakBTCUSD_FiltersType2.mqh"
+#include "BreakBTCUSD_FiltersS1Type2.mqh"
+#include "BreakBTCUSD_Config.mqh"

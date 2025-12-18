@@ -1,0 +1,5 @@
+#include "MA120M1NIKK225_Filters.mqh"
+#include "MA120M1NIKK225_TP1.mqh"
+#include "MA120M1NIKK225_FiltersType2.mqh"
+#include "MA120M1NIKK225_FiltersS1Type2.mqh"
+#include "MA120M1NIKK225_Config.mqh"

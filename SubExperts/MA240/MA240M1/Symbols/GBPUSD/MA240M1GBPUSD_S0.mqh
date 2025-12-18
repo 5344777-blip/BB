@@ -1,0 +1,5 @@
+#include "MA240M1GBPUSD_Filters.mqh"
+#include "MA240M1GBPUSD_TP1.mqh"
+#include "MA240M1GBPUSD_FiltersType2.mqh"
+#include "MA240M1GBPUSD_FiltersS1Type2.mqh"
+#include "MA240M1GBPUSD_Config.mqh"

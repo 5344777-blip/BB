@@ -1,0 +1,5 @@
+#include "BreakM5SPX500_Filters.mqh"
+#include "BreakM5SPX500_TP1.mqh"
+#include "BreakM5SPX500_FiltersType2.mqh"
+#include "BreakM5SPX500_FiltersS1Type2.mqh"
+#include "BreakM5SPX500_Config.mqh"

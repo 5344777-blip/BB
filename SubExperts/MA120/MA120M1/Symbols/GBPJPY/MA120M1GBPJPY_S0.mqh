@@ -1,0 +1,5 @@
+#include "MA120M1GBPJPY_Filters.mqh"
+#include "MA120M1GBPJPY_TP1.mqh"
+#include "MA120M1GBPJPY_FiltersType2.mqh"
+#include "MA120M1GBPJPY_FiltersS1Type2.mqh"
+#include "MA120M1GBPJPY_Config.mqh"

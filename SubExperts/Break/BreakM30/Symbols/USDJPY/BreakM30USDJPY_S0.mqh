@@ -1,0 +1,5 @@
+#include "BreakM30USDJPY_Filters.mqh"
+#include "BreakM30USDJPY_TP1.mqh"
+#include "BreakM30USDJPY_FiltersType2.mqh"
+#include "BreakM30USDJPY_FiltersS1Type2.mqh"
+#include "BreakM30USDJPY_Config.mqh"

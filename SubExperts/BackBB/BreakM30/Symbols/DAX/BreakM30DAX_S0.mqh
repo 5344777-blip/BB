@@ -1,0 +1,5 @@
+#include "BreakM30DAX_Filters.mqh"
+#include "BreakM30DAX_TP1.mqh"
+#include "BreakM30DAX_FiltersType2.mqh"
+#include "BreakM30DAX_FiltersS1Type2.mqh"
+#include "BreakM30DAX_Config.mqh"

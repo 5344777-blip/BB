@@ -1,0 +1,5 @@
+#include "MA120M1GOLD_Filters.mqh"
+#include "MA120M1GOLD_TP1.mqh"
+#include "MA120M1GOLD_FiltersType2.mqh"
+#include "MA120M1GOLD_FiltersS1Type2.mqh"
+#include "MA120M1GOLD_Config.mqh"

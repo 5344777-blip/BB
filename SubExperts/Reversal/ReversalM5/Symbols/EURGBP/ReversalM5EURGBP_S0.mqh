@@ -1,0 +1,5 @@
+#include "ReversalM5EURGBP_Filters.mqh"
+#include "ReversalM5EURGBP_TP1.mqh"
+#include "ReversalM5EURGBP_FiltersType2.mqh"
+#include "ReversalM5EURGBP_FiltersS1Type2.mqh"
+#include "ReversalM5EURGBP_Config.mqh"

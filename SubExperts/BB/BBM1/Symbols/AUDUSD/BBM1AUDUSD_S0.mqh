@@ -1,0 +1,5 @@
+#include "BBM1AUDUSD_Filters.mqh"
+#include "BBM1AUDUSD_TP1.mqh"
+#include "BBM1AUDUSD_FiltersType2.mqh"
+#include "BBM1AUDUSD_FiltersS1Type2.mqh"
+#include "BBM1AUDUSD_Config.mqh"

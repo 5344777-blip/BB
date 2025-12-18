@@ -1,0 +1,38 @@
+#include "..\..\Filters\BBH1BaseFiltersML.mqh"
+
+
+class CBBH1WTI_Filters : public CBBH1BaseFiltersML
+{
+   protected: virtual void SetThreshold(ENUM_QUALITY quality)
+   {
+      switch(quality)
+      {
+         case HIGH_QUALITY :
+            _stopMinus = -7.5;
+            _stopPlus = 13;
+            _stopMix = 0.25;
+            _tradePlus = INT_MAX;
+            _tradeMinus = INT_MAX;
+            _tradeMix = INT_MAX;
+            _maxMinus = 21;
+            _maxPLus = 22;
+            BBH1;
+
+         case NORMAL_QUALITY :
+            _stopMinus = -14.5;
+            _stopPlus = 1.54;
+            _stopMix = -0.63;
+            _tradePlus = 15;
+            _tradeMinus = -7;
+            _tradeMix = 0.35;
+            _maxMinus = 21;
+            _maxPLus = 22;
+            BBH1;
+      };
+   }
+
+   public: virtual void AddSubTest()
+   {
+
+   };
+};

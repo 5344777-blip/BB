@@ -1,0 +1,5 @@
+#include "BreakDAX_Filters.mqh"
+#include "BreakDAX_TP1.mqh"
+#include "BreakDAX_FiltersType2.mqh"
+#include "BreakDAX_FiltersS1Type2.mqh"
+#include "BreakDAX_Config.mqh"

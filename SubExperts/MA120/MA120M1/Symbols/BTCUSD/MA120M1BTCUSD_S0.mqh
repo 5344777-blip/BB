@@ -1,0 +1,5 @@
+#include "MA120M1BTCUSD_Filters.mqh"
+#include "MA120M1BTCUSD_TP1.mqh"
+#include "MA120M1BTCUSD_FiltersType2.mqh"
+#include "MA120M1BTCUSD_FiltersS1Type2.mqh"
+#include "MA120M1BTCUSD_Config.mqh"

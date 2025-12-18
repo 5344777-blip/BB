@@ -1,0 +1,5 @@
+#include "ReversalSPX500_Filters.mqh"
+#include "ReversalSPX500_TP1.mqh"
+#include "ReversalSPX500_FiltersType2.mqh"
+#include "ReversalSPX500_FiltersS1Type2.mqh"
+#include "ReversalSPX500_Config.mqh"

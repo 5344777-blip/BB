@@ -1,0 +1,7 @@
+#include "SignalReversalM1.mqh"
+#include "TrailingReversalM1.mqh"
+#include "PriceReversalM1.mqh"
+#include "MoneyLotReversalM1.mqh"
+#include "SubExpertReversalM1.mqh"
+#include "PosCloseReversalM1.mqh"
+#include "DictReversalM1.mqh"

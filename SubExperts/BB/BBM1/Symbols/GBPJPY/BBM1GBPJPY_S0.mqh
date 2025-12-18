@@ -1,0 +1,5 @@
+#include "BBM1GBPJPY_Filters.mqh"
+#include "BBM1GBPJPY_TP1.mqh"
+#include "BBM1GBPJPY_FiltersType2.mqh"
+#include "BBM1GBPJPY_FiltersS1Type2.mqh"
+#include "BBM1GBPJPY_Config.mqh"

@@ -1,0 +1,5 @@
+#include "ReversalM5ETHUSD_Filters.mqh"
+#include "ReversalM5ETHUSD_TP1.mqh"
+#include "ReversalM5ETHUSD_FiltersType2.mqh"
+#include "ReversalM5ETHUSD_FiltersS1Type2.mqh"
+#include "ReversalM5ETHUSD_Config.mqh"

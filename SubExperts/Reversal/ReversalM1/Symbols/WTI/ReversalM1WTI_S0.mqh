@@ -1,0 +1,5 @@
+#include "ReversalM1WTI_Filters.mqh"
+#include "ReversalM1WTI_TP1.mqh"
+#include "ReversalM1WTI_FiltersType2.mqh"
+#include "ReversalM1WTI_FiltersS1Type2.mqh"
+#include "ReversalM1WTI_Config.mqh"

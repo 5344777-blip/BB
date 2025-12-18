@@ -1,0 +1,5 @@
+#include "BreakM30WTI_Filters.mqh"
+#include "BreakM30WTI_TP1.mqh"
+#include "BreakM30WTI_FiltersType2.mqh"
+#include "BreakM30WTI_FiltersS1Type2.mqh"
+#include "BreakM30WTI_Config.mqh"

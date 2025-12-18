@@ -1,0 +1,5 @@
+#include "BBM1USDCAD_Filters.mqh"
+#include "BBM1USDCAD_TP1.mqh"
+#include "BBM1USDCAD_FiltersType2.mqh"
+#include "BBM1USDCAD_FiltersS1Type2.mqh"
+#include "BBM1USDCAD_Config.mqh"

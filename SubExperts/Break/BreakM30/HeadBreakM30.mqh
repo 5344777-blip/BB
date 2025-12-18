@@ -1,0 +1,7 @@
+#include "SignalBreakM30.mqh"
+#include "TrailingBreakM30.mqh"
+#include "PriceBreakM30.mqh"
+#include "MoneyLotBreakM30.mqh"
+#include "SubExpertBreakM30.mqh"
+#include "PosCloseBreakM30.mqh"
+#include "DictBreakM30.mqh"

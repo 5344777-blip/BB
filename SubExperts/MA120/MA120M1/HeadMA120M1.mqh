@@ -1,0 +1,7 @@
+#include "SignalMA120M1.mqh"
+#include "TrailingMA120M1.mqh"
+#include "PriceMA120M1.mqh"
+#include "MoneyLotMA120M1.mqh"
+#include "SubExpertMA120M1.mqh"
+#include "PosCloseMA120M1.mqh"
+#include "DictMA120M1.mqh"

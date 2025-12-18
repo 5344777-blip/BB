@@ -1,0 +1,5 @@
+#include "ReversalNZDUSD_Filters.mqh"
+#include "ReversalNZDUSD_TP1.mqh"
+#include "ReversalNZDUSD_FiltersType2.mqh"
+#include "ReversalNZDUSD_FiltersS1Type2.mqh"
+#include "ReversalNZDUSD_Config.mqh"

@@ -1,0 +1,5 @@
+#include "MA120M1DAX_Filters.mqh"
+#include "MA120M1DAX_TP1.mqh"
+#include "MA120M1DAX_FiltersType2.mqh"
+#include "MA120M1DAX_FiltersS1Type2.mqh"
+#include "MA120M1DAX_Config.mqh"

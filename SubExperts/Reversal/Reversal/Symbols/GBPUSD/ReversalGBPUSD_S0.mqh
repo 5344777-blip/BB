@@ -1,0 +1,5 @@
+#include "ReversalGBPUSD_Filters.mqh"
+#include "ReversalGBPUSD_TP1.mqh"
+#include "ReversalGBPUSD_FiltersType2.mqh"
+#include "ReversalGBPUSD_FiltersS1Type2.mqh"
+#include "ReversalGBPUSD_Config.mqh"

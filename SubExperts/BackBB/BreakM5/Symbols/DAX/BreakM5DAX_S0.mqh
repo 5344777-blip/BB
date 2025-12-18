@@ -1,0 +1,5 @@
+#include "BreakM5DAX_Filters.mqh"
+#include "BreakM5DAX_TP1.mqh"
+#include "BreakM5DAX_FiltersType2.mqh"
+#include "BreakM5DAX_FiltersS1Type2.mqh"
+#include "BreakM5DAX_Config.mqh"

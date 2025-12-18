@@ -1,0 +1,5 @@
+#include "ReversalGBPJPY_Filters.mqh"
+#include "ReversalGBPJPY_TP1.mqh"
+#include "ReversalGBPJPY_FiltersType2.mqh"
+#include "ReversalGBPJPY_FiltersS1Type2.mqh"
+#include "ReversalGBPJPY_Config.mqh"

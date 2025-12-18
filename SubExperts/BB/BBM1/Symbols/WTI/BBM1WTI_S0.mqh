@@ -1,0 +1,5 @@
+#include "BBM1WTI_Filters.mqh"
+#include "BBM1WTI_TP1.mqh"
+#include "BBM1WTI_FiltersType2.mqh"
+#include "BBM1WTI_FiltersS1Type2.mqh"
+#include "BBM1WTI_Config.mqh"

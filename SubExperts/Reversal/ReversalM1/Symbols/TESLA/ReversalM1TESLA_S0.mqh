@@ -1,0 +1,5 @@
+#include "ReversalM1TESLA_Filters.mqh"
+#include "ReversalM1TESLA_TP1.mqh"
+#include "ReversalM1TESLA_FiltersType2.mqh"
+#include "ReversalM1TESLA_FiltersS1Type2.mqh"
+#include "ReversalM1TESLA_Config.mqh"

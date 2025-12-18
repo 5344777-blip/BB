@@ -1,0 +1,21 @@
+#include "M15\120\Bear\ArrayRedBear_M15_120_HighVol.mqh"
+#include "M15\120\Bull\ArrayRedBull_M15_120_HighVol.mqh"
+#include "M15\480\Bear\ArrayRedBear_M15_480_HighVol.mqh"
+#include "M15\480\Bull\ArrayRedBull_M15_480_HighVol.mqh"
+#include "M5\120\Bear\ArrayRedBear_M5_120_HighVol.mqh"
+#include "M5\120\Bull\ArrayRedBull_M5_120_HighVol.mqh"
+
+#include "M30\120\Bear\ArrayRedBear_M30_120_HighVol.mqh"
+#include "M30\120\Bull\ArrayRedBull_M30_120_HighVol.mqh"
+#include "M1\120\Bear\ArrayRedBear_M1_120_HighVol.mqh"
+#include "M1\120\Bull\ArrayRedBull_M1_120_HighVol.mqh"
+
+#include "M15\120\Bull\ArrayOrangeBull_M15_120_HighVol.mqh"
+#include "M15\120\Bear\ArrayOrangeBear_M15_120_HighVol.mqh"
+#include "M5\120\Bull\ArrayOrangeBull_M5_120_HighVol.mqh"
+#include "M5\120\Bear\ArrayOrangeBear_M5_120_HighVol.mqh"
+
+#include "M30\120\Bull\ArrayOrangeBull_M30_120_HighVol.mqh"
+#include "M30\120\Bear\ArrayOrangeBear_M30_120_HighVol.mqh"
+#include "M1\120\Bull\ArrayOrangeBull_M1_120_HighVol.mqh"
+#include "M1\120\Bear\ArrayOrangeBear_M1_120_HighVol.mqh"

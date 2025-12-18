@@ -1,0 +1,5 @@
+#include "ReversalM1USDJPY_Filters.mqh"
+#include "ReversalM1USDJPY_TP1.mqh"
+#include "ReversalM1USDJPY_FiltersType2.mqh"
+#include "ReversalM1USDJPY_FiltersS1Type2.mqh"
+#include "ReversalM1USDJPY_Config.mqh"

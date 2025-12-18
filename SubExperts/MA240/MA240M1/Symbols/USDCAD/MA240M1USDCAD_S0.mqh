@@ -1,0 +1,5 @@
+#include "MA240M1USDCAD_Filters.mqh"
+#include "MA240M1USDCAD_TP1.mqh"
+#include "MA240M1USDCAD_FiltersType2.mqh"
+#include "MA240M1USDCAD_FiltersS1Type2.mqh"
+#include "MA240M1USDCAD_Config.mqh"

@@ -1,0 +1,5 @@
+#include "BreakTESLA_Filters.mqh"
+#include "BreakTESLA_TP1.mqh"
+#include "BreakTESLA_FiltersType2.mqh"
+#include "BreakTESLA_FiltersS1Type2.mqh"
+#include "BreakTESLA_Config.mqh"

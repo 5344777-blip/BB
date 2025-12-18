@@ -1,0 +1,5 @@
+#include "BreakM1SILVER_Filters.mqh"
+#include "BreakM1SILVER_TP1.mqh"
+#include "BreakM1SILVER_FiltersType2.mqh"
+#include "BreakM1SILVER_FiltersS1Type2.mqh"
+#include "BreakM1SILVER_Config.mqh"

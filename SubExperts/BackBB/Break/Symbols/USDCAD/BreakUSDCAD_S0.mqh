@@ -1,0 +1,5 @@
+#include "BreakUSDCAD_Filters.mqh"
+#include "BreakUSDCAD_TP1.mqh"
+#include "BreakUSDCAD_FiltersType2.mqh"
+#include "BreakUSDCAD_FiltersS1Type2.mqh"
+#include "BreakUSDCAD_Config.mqh"

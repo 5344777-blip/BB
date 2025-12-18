@@ -1,0 +1,5 @@
+#include "BBM1EURCHF_Filters.mqh"
+#include "BBM1EURCHF_TP1.mqh"
+#include "BBM1EURCHF_FiltersType2.mqh"
+#include "BBM1EURCHF_FiltersS1Type2.mqh"
+#include "BBM1EURCHF_Config.mqh"

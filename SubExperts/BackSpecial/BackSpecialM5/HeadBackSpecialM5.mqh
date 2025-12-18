@@ -1,0 +1,7 @@
+#include "SignalBackSpecialM5.mqh"
+#include "TrailingBackSpecialM5.mqh"
+#include "PriceBackSpecialM5.mqh"
+#include "MoneyLotBackSpecialM5.mqh"
+#include "SubExpertBackSpecialM5.mqh"
+#include "PosCloseBackSpecialM5.mqh"
+#include "DictBackSpecialM5.mqh"

@@ -1,0 +1,5 @@
+#include "MA120M1EURGBP_Filters.mqh"
+#include "MA120M1EURGBP_TP1.mqh"
+#include "MA120M1EURGBP_FiltersType2.mqh"
+#include "MA120M1EURGBP_FiltersS1Type2.mqh"
+#include "MA120M1EURGBP_Config.mqh"

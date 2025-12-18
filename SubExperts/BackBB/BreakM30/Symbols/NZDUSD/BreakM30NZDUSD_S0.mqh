@@ -1,0 +1,5 @@
+#include "BreakM30NZDUSD_Filters.mqh"
+#include "BreakM30NZDUSD_TP1.mqh"
+#include "BreakM30NZDUSD_FiltersType2.mqh"
+#include "BreakM30NZDUSD_FiltersS1Type2.mqh"
+#include "BreakM30NZDUSD_Config.mqh"

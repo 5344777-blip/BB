@@ -1,0 +1,5 @@
+#include "MA120M1WTI_Filters.mqh"
+#include "MA120M1WTI_TP1.mqh"
+#include "MA120M1WTI_FiltersType2.mqh"
+#include "MA120M1WTI_FiltersS1Type2.mqh"
+#include "MA120M1WTI_Config.mqh"

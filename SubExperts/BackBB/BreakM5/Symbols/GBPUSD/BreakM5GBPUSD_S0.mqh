@@ -1,0 +1,5 @@
+#include "BreakM5GBPUSD_Filters.mqh"
+#include "BreakM5GBPUSD_TP1.mqh"
+#include "BreakM5GBPUSD_FiltersType2.mqh"
+#include "BreakM5GBPUSD_FiltersS1Type2.mqh"
+#include "BreakM5GBPUSD_Config.mqh"

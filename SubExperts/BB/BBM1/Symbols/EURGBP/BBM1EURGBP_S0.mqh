@@ -1,0 +1,5 @@
+#include "BBM1EURGBP_Filters.mqh"
+#include "BBM1EURGBP_TP1.mqh"
+#include "BBM1EURGBP_FiltersType2.mqh"
+#include "BBM1EURGBP_FiltersS1Type2.mqh"
+#include "BBM1EURGBP_Config.mqh"

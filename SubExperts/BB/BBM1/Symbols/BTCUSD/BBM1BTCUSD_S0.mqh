@@ -1,0 +1,5 @@
+#include "BBM1BTCUSD_Filters.mqh"
+#include "BBM1BTCUSD_TP1.mqh"
+#include "BBM1BTCUSD_FiltersType2.mqh"
+#include "BBM1BTCUSD_FiltersS1Type2.mqh"
+#include "BBM1BTCUSD_Config.mqh"

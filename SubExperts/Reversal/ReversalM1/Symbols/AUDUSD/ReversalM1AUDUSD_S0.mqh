@@ -1,0 +1,5 @@
+#include "ReversalM1AUDUSD_Filters.mqh"
+#include "ReversalM1AUDUSD_TP1.mqh"
+#include "ReversalM1AUDUSD_FiltersType2.mqh"
+#include "ReversalM1AUDUSD_FiltersS1Type2.mqh"
+#include "ReversalM1AUDUSD_Config.mqh"

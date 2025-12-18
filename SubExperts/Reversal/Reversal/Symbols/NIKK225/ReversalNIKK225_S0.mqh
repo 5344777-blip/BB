@@ -1,0 +1,5 @@
+#include "ReversalNIKK225_Filters.mqh"
+#include "ReversalNIKK225_TP1.mqh"
+#include "ReversalNIKK225_FiltersType2.mqh"
+#include "ReversalNIKK225_FiltersS1Type2.mqh"
+#include "ReversalNIKK225_Config.mqh"

@@ -1,0 +1,5 @@
+#include "ReversalM5NQ100_Filters.mqh"
+#include "ReversalM5NQ100_TP1.mqh"
+#include "ReversalM5NQ100_FiltersType2.mqh"
+#include "ReversalM5NQ100_FiltersS1Type2.mqh"
+#include "ReversalM5NQ100_Config.mqh"

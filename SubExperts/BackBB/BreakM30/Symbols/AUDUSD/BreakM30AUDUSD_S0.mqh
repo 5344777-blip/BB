@@ -1,0 +1,5 @@
+#include "BreakM30AUDUSD_Filters.mqh"
+#include "BreakM30AUDUSD_TP1.mqh"
+#include "BreakM30AUDUSD_FiltersType2.mqh"
+#include "BreakM30AUDUSD_FiltersS1Type2.mqh"
+#include "BreakM30AUDUSD_Config.mqh"
